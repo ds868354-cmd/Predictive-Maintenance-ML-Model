@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "model_type": "TABULAR_ML",
+  "task": "regression",
+  "backends": {
+    "tree_ensemble_json": {
+      "n_rows": 300,
+      "row_errors": 0,
+      "first_error": null,
+      "max_difference": 0.0,
+      "mean_difference": 0.0,
+      "difference_kind": "absolute (target units)",
+      "mismatching_rows": 0,
+      "target_scale": 53.3105131131459,
+      "tolerance": {
+        "abs_tol": 0.053310513113145906,
+        "reg_rel_tol": 0.001
+      },
+      "status": "PASS",
+      "metrics": {
+        "deployed": {
+          "rmse": 12.913415544345206,
+          "r2": 0.8093958694542737
+        },
+        "in_memory": {
+          "rmse": 12.913415544345206,
+          "r2": 0.8093958694542737
+        }
+      }
+    }
+  },
+  "notes": [
+    "engineered columns (date parts, geo distance, frequency codes) are fed to the serving path as already-engineered values; log1p / ordinal / category-map expansions are re-derived by the serving path from their raw source columns"
+  ],
+  "tolerances": {
+    "prob_tol": 0.001,
+    "label_mismatch_frac": 0.005,
+    "reg_rel_tol": 0.001
+  },
+  "n_rows": 300,
+  "max_difference": 0.0,
+  "mean_difference": 0.0,
+  "mismatching_rows": 0,
+  "resulting_metrics_via_deployed_path": {
+    "tree_ensemble_json": {
+      "rmse": 12.913415544345206,
+      "r2": 0.8093958694542737
+    }
+  }
+}

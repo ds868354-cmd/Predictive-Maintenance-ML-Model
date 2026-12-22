@@ -1,0 +1,51 @@
+{
+  "name": "Ann",
+  "industry": "manufacturing_iiot",
+  "industry_source": "explicit (--industry / config)",
+  "model_type": "TABULAR_ML",
+  "task": "regression",
+  "source_url": "UNSPECIFIED - owner must confirm",
+  "license": "UNSPECIFIED - owner must confirm",
+  "collection_method": "UNSPECIFIED - owner must confirm The original collection and labelling process is not documented in this run.",
+  "known_limitations": "Measured in this run (not a data-owner statement): 490000 rows used; 1 column(s) dropped before training. Representativeness, labelling quality and sampling bias were not independently verified; results hold for this data distribution only.",
+  "complete": true,
+  "missing_fields": [],
+  "defaulted_fields": [
+    "source_url",
+    "license",
+    "collection_method",
+    "known_limitations"
+  ],
+  "field_sources": {
+    "source_url": "default",
+    "license": "default",
+    "collection_method": "default",
+    "known_limitations": "default"
+  },
+  "needs_owner_confirmation": true,
+  "metadata_file": null,
+  "n_rows_used": 490000,
+  "n_test_rows": 98001,
+  "class_distribution": null,
+  "dropped_columns": {
+    "system_status": "constant column (a single value)"
+  },
+  "audit_findings": [],
+  "sensitive_features": [],
+  "sensitive_reviewed": {},
+  "sensitive_scan": {},
+  "sensitive_review_source": {},
+  "business_justified": {},
+  "sensitive_features_dropped": [],
+  "fairness_disparity": [],
+  "fairness_check_status": "NOT_APPLICABLE",
+  "fairness_review_pending": [],
+  "dropped_columns_category": {
+    "system_status": "no_signal"
+  },
+  "unspecified_fields": [
+    "source_url",
+    "license",
+    "collection_method"
+  ]
+}

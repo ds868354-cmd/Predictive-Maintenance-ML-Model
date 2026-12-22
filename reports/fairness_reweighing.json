@@ -1,0 +1,13 @@
+{
+  "status": "NOT_APPLICABLE",
+  "per_column": {},
+  "business_justified_accepted": {},
+  "threshold": 0.8,
+  "test_split_disparate_impact": {},
+  "reweighing": {
+    "applied": false,
+    "reason": "no sensitive feature columns detected (or dataset_audit.auto_fairness_check is off)"
+  },
+  "post_process_mitigated": false,
+  "status_detail": "NOT_APPLICABLE"
+}

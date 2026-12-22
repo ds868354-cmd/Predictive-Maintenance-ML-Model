@@ -1,0 +1,31 @@
+{
+  "model": {
+    "type": "TABULAR_ML",
+    "task": "regression",
+    "target_col": "target_efficiency_score"
+  },
+  "industry": {
+    "applied": "manufacturing_iiot",
+    "confidence": null,
+    "detected": true,
+    "evidence": [],
+    "active_domains": [
+      "healthcare",
+      "finance",
+      "real_estate",
+      "hr",
+      "manufacturing_iiot"
+    ]
+  },
+  "sensitive_columns_found": {},
+  "sensitive_columns_dropped": [],
+  "target_bounds": {
+    "min": -64.34568786621094,
+    "max": 171.96832275390625,
+    "floor": null,
+    "ceiling": null,
+    "source": "detected"
+  },
+  "language": null,
+  "applied_domain_config_file": "/content/domain_config.yaml"
+}

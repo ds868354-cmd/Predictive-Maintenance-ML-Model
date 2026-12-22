@@ -1,0 +1,185 @@
+{
+  "stages": [
+    {
+      "stage": "route",
+      "seconds": 2757.78,
+      "nested": false
+    },
+    {
+      "stage": "run_tabular_ml_auto",
+      "seconds": 1329.9,
+      "nested": true
+    },
+    {
+      "stage": "run_dl_sanity_ann",
+      "seconds": 1104.05,
+      "nested": true
+    },
+    {
+      "stage": "run_dl_extra_tuning",
+      "seconds": 1095.96,
+      "nested": true
+    },
+    {
+      "stage": "train_and_evaluate",
+      "seconds": 25.75,
+      "nested": true
+    },
+    {
+      "stage": "auto_preprocess",
+      "seconds": 21.62,
+      "nested": true
+    },
+    {
+      "stage": "build_feature_expansion",
+      "seconds": 17.14,
+      "nested": true
+    },
+    {
+      "stage": "run_shared_data_sanity",
+      "seconds": 6.05,
+      "nested": true
+    },
+    {
+      "stage": "run_shared_data_sanity",
+      "seconds": 5.61,
+      "nested": true
+    },
+    {
+      "stage": "run_deployability_governance",
+      "seconds": 3.71,
+      "nested": false
+    },
+    {
+      "stage": "run_shared_data_sanity",
+      "seconds": 2.99,
+      "nested": true
+    },
+    {
+      "stage": "auto_preprocess",
+      "seconds": 2.69,
+      "nested": true
+    },
+    {
+      "stage": "generate_validation_report",
+      "seconds": 2.18,
+      "nested": false
+    },
+    {
+      "stage": "run_shared_data_sanity",
+      "seconds": 1.67,
+      "nested": true
+    },
+    {
+      "stage": "audit_input_data_quality",
+      "seconds": 1.51,
+      "nested": true
+    },
+    {
+      "stage": "run_export_parity_test",
+      "seconds": 0.84,
+      "nested": true
+    },
+    {
+      "stage": "verify_tree_export",
+      "seconds": 0.39,
+      "nested": false
+    },
+    {
+      "stage": "export_tree_ensemble_to_json",
+      "seconds": 0.28,
+      "nested": false
+    },
+    {
+      "stage": "generate_readme",
+      "seconds": 0.11,
+      "nested": false
+    },
+    {
+      "stage": "filter_by_vif",
+      "seconds": 0.03,
+      "nested": true
+    },
+    {
+      "stage": "generate_app_py",
+      "seconds": 0.03,
+      "nested": false
+    },
+    {
+      "stage": "write_ci_and_guard_files",
+      "seconds": 0.02,
+      "nested": false
+    },
+    {
+      "stage": "generate_pipeline_run_summary",
+      "seconds": 0.01,
+      "nested": false
+    },
+    {
+      "stage": "compute_honest_metrics",
+      "seconds": 0.01,
+      "nested": true
+    },
+    {
+      "stage": "generate_enterprise_bundle",
+      "seconds": 0.01,
+      "nested": false
+    },
+    {
+      "stage": "export_classical_json",
+      "seconds": 0.0,
+      "nested": false
+    },
+    {
+      "stage": "generate_analysis_notebook",
+      "seconds": 0.0,
+      "nested": false
+    },
+    {
+      "stage": "verify_no_pickle_joblib",
+      "seconds": 0.0,
+      "nested": false
+    }
+  ],
+  "hardware": {
+    "cpu_cores": 2,
+    "cpu_vendor": "Intel",
+    "ram_total_gb": 13.605818368,
+    "ram_available_gb": 11.117379584,
+    "cuda": {
+      "available": true,
+      "count": 1,
+      "devices": [
+        {
+          "name": "Tesla T4",
+          "vram_gb": 15.6
+        }
+      ],
+      "source": "torch",
+      "torch_usable": true
+    },
+    "tpu": {
+      "available": false,
+      "device_count": 0,
+      "reason": "no TPU environment hints found"
+    },
+    "mps": false,
+    "deep_device": "cuda",
+    "booster_gpu": {
+      "xgboost": true
+    },
+    "notes": []
+  },
+  "scale_plan": {
+    "tier": "large",
+    "n_rows": 490000,
+    "n_cols": 12,
+    "est_peak_ram_gb": 0.16,
+    "ram_budget_gb": 6.67,
+    "fits_in_ram": true,
+    "ram_limited_rows": 19852463,
+    "rows_to_keep": 490000,
+    "warnings": []
+  },
+  "ram_guard": null
+}

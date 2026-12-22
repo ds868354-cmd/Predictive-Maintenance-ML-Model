@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "run_id": "c9a3a09e18cc",
+  "generated_at": "2026-12-22T13:04:48Z",
+  "note": "COUNTS ONLY -- no matched values, names or identifiers are stored in this file.",
+  "model_type": "TABULAR_ML",
+  "sections": {
+    "sensitive_scan": {
+      "status": "APPLIED",
+      "who": "TABULAR_ML",
+      "drop_sensitive_features": {
+        "value": false,
+        "source": "ignored: no regulated industry is named"
+      },
+      "sensitive_columns_in_model": 0,
+      "sensitive_columns_dropped_before_training": 0,
+      "domains_active": 5,
+      "note": "counts only; see sensitive_scan_report.json for the governance detail"
+    }
+  }
+}

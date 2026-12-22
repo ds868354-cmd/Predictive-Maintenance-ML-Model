@@ -1,0 +1,1378 @@
+{
+  "target_col": "target_efficiency_score",
+  "task": "regression",
+  "model_family": "TABULAR_ML",
+  "numeric_cols": [
+    "sensor_alpha_micro",
+    "sensor_beta_mega",
+    "thermal_flux",
+    "magnetic_field",
+    "vibration_freq",
+    "pressure_psi",
+    "correlated_dummy",
+    "vibration_freq__prod__pressure_psi",
+    "vibration_freq__ratio__pressure_psi",
+    "pressure_psi__ratio__vibration_freq",
+    "vibration_freq__prod__sensor_beta_mega",
+    "vibration_freq__ratio__sensor_beta_mega",
+    "sensor_beta_mega__ratio__vibration_freq",
+    "vibration_freq__prod__correlated_dummy",
+    "vibration_freq__ratio__correlated_dummy",
+    "correlated_dummy__ratio__vibration_freq",
+    "vibration_freq__prod__thermal_flux",
+    "thermal_flux__ratio__vibration_freq",
+    "pressure_psi__prod__sensor_beta_mega",
+    "pressure_psi__ratio__sensor_beta_mega",
+    "pressure_psi__prod__correlated_dummy",
+    "pressure_psi__ratio__correlated_dummy",
+    "pressure_psi__prod__thermal_flux",
+    "pressure_psi__ratio__thermal_flux",
+    "thermal_flux__ratio__pressure_psi",
+    "sensor_beta_mega__prod__correlated_dummy",
+    "sensor_beta_mega__ratio__correlated_dummy",
+    "correlated_dummy__ratio__sensor_beta_mega",
+    "sensor_beta_mega__prod__thermal_flux",
+    "sensor_beta_mega__ratio__thermal_flux",
+    "thermal_flux__ratio__sensor_beta_mega",
+    "correlated_dummy__prod__thermal_flux",
+    "correlated_dummy__ratio__thermal_flux",
+    "thermal_flux__ratio__correlated_dummy",
+    "vibration_freq__grpdev__machine_grade",
+    "pressure_psi__grpdev__machine_grade",
+    "sensor_beta_mega__grpdev__machine_grade",
+    "correlated_dummy__grpdev__machine_grade",
+    "thermal_flux__grpdev__machine_grade",
+    "thermal_flux_is_missing",
+    "magnetic_field_is_missing",
+    "machine_grade_is_missing"
+  ],
+  "categorical_cols": [
+    "machine_grade"
+  ],
+  "feature_names": [
+    "sensor_alpha_micro",
+    "sensor_beta_mega",
+    "thermal_flux",
+    "magnetic_field",
+    "vibration_freq",
+    "pressure_psi",
+    "correlated_dummy",
+    "vibration_freq__prod__pressure_psi",
+    "vibration_freq__ratio__pressure_psi",
+    "pressure_psi__ratio__vibration_freq",
+    "vibration_freq__prod__sensor_beta_mega",
+    "vibration_freq__ratio__sensor_beta_mega",
+    "sensor_beta_mega__ratio__vibration_freq",
+    "vibration_freq__prod__correlated_dummy",
+    "vibration_freq__ratio__correlated_dummy",
+    "correlated_dummy__ratio__vibration_freq",
+    "vibration_freq__prod__thermal_flux",
+    "thermal_flux__ratio__vibration_freq",
+    "pressure_psi__prod__sensor_beta_mega",
+    "pressure_psi__ratio__sensor_beta_mega",
+    "pressure_psi__prod__correlated_dummy",
+    "pressure_psi__ratio__correlated_dummy",
+    "pressure_psi__prod__thermal_flux",
+    "pressure_psi__ratio__thermal_flux",
+    "thermal_flux__ratio__pressure_psi",
+    "sensor_beta_mega__prod__correlated_dummy",
+    "sensor_beta_mega__ratio__correlated_dummy",
+    "correlated_dummy__ratio__sensor_beta_mega",
+    "sensor_beta_mega__prod__thermal_flux",
+    "sensor_beta_mega__ratio__thermal_flux",
+    "thermal_flux__ratio__sensor_beta_mega",
+    "correlated_dummy__prod__thermal_flux",
+    "correlated_dummy__ratio__thermal_flux",
+    "thermal_flux__ratio__correlated_dummy",
+    "vibration_freq__grpdev__machine_grade",
+    "pressure_psi__grpdev__machine_grade",
+    "sensor_beta_mega__grpdev__machine_grade",
+    "correlated_dummy__grpdev__machine_grade",
+    "thermal_flux__grpdev__machine_grade",
+    "thermal_flux_is_missing",
+    "magnetic_field_is_missing",
+    "machine_grade_is_missing",
+    "machine_grade=grade-a",
+    "machine_grade=grade-b",
+    "machine_grade=None"
+  ],
+  "class_names": null,
+  "impute_medians": [
+    5.741246695833979e-07,
+    2003.4503784179688,
+    272.68846130371094,
+    -0.00025218824157491326,
+    -13.886966705322266,
+    100.1092758178711,
+    2.1189307517488487e-06,
+    -1319.5164610882857,
+    -0.13855517022908148,
+    0.06644550052805728,
+    -372042.84103319235,
+    -4.99999999999995e-05,
+    1.3537591059693876,
+    0.00030680348026607476,
+    -28778.5873129431,
+    1.2397750755777366e-09,
+    -3747.5804968337616,
+    0.18122760623281736,
+    188977.99562801374,
+    0.0006649144738478052,
+    0.00020506906743037508,
+    208569.5800442556,
+    25513.03153924347,
+    0.3667596463588266,
+    2.726581016412368,
+    0.00108432013262489,
+    4221474.113014366,
+    2.1443291188915977e-13,
+    530726.9691498205,
+    7.754623923200878,
+    0.0018153290108783248,
+    0.0006292254104712843,
+    9.60911219398237e-09,
+    568824.0645714988,
+    233.40629087060182,
+    0.03365085367187248,
+    -4979456.308658177,
+    -2.489882839508349e-06,
+    -0.1592663208203362,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "outlier_bounds": null,
+  "winsorize_caps": null,
+  "scaling_audit": {
+    "method": "standard",
+    "requested": "standard",
+    "reason": "configured",
+    "ann_scaling_mode": null,
+    "n_numeric_in": 42,
+    "n_numeric_out": 42,
+    "ann_guard_upgrade": false,
+    "trigger": null,
+    "triggered_by": [],
+    "trigger_summary": null,
+    "winsorize_strict": false,
+    "percentile_winsor": null,
+    "missing_indicator_columns": [],
+    "missing_indicator_min_rate": null,
+    "scaled_columns": null,
+    "unscaled_discrete_columns": null,
+    "fit_scope": {
+      "fit_rows": 318500,
+      "fit_split": "train",
+      "val_test_rows_used_for_fit": 0
+    }
+  },
+  "scale_recipe": {
+    "method": "standard",
+    "mean_": [
+      2.8682804545725934e-07,
+      2027.474799397323,
+      272.8487807778685,
+      -0.0001234994746619303,
+      -12.994883209845947,
+      100.06765042250456,
+      8.092722532480827e-07,
+      -2005.0714876366396,
+      -0.26125069606428497,
+      0.20712017250259196,
+      -3900375.506985718,
+      0.0002009325576820164,
+      126.30913792189497,
+      0.0011563523498885663,
+      -552305.2623882513,
+      1.098369857435717e-08,
+      -5728.850000757491,
+      0.5351731095329721,
+      264902.753672705,
+      0.002005386546535169,
+      3.337792735993441e-05,
+      475060.9371202161,
+      27179.454275574648,
+      0.4092741677011513,
+      2.915335721611745,
+      -0.21130719922862332,
+      120836729.28433402,
+      2.8114319814792302e-11,
+      720293.2695590798,
+      14.058403215765388,
+      0.005174191682667647,
+      0.0003927886174810652,
+      3.851177006883934e-09,
+      1245914.2744281807,
+      234.52891339518337,
+      4.968351131541677e-06,
+      -4982370.950424116,
+      9.519595656460502e-08,
+      -0.009700489493278227,
+      0.060075353218210364,
+      0.06036106750392465,
+      0.2165651491365777
+    ],
+    "scale_": [
+      0.00016771177790455666,
+      168616.0729887132,
+      83.89906404153575,
+      0.08396787122425087,
+      1740.5646786560237,
+      25.443986388835146,
+      0.0005432086454052449,
+      180830.4602076843,
+      19.5747139009375,
+      0.6239850805814717,
+      295288726.44704396,
+      0.06722602880110165,
+      1734.7764374457333,
+      0.9529968103486571,
+      16057479.729234245,
+      2.1813363837938877e-06,
+      486078.160412067,
+      1.5958040414373509,
+      17493996.099332064,
+      0.006092639098029762,
+      0.05595784369470321,
+      851333.0677730197,
+      10933.895191866657,
+      0.18163795006202463,
+      1.2201428313262006,
+      92.410681660507,
+      2076375991.5477357,
+      2.1269768390012327e-08,
+      47042770.155332945,
+      725.1524266969225,
+      0.015545815852446172,
+      0.1505007008117151,
+      2.2959091006915362e-06,
+      2266557.0444752434,
+      1740.6202399321528,
+      25.443631568871638,
+      205399.10209267493,
+      0.0004537732317676586,
+      83.89881574901484,
+      0.2376263982684222,
+      0.23815459062093094,
+      0.41190373306926453
+    ]
+  },
+  "missing_indicator": null,
+  "label_noise_filter": null,
+  "encode_recipe": {
+    "categorical_cols": [
+      "machine_grade"
+    ],
+    "encoders": {
+      "onehot_categories": [
+        [
+          "grade-a",
+          "grade-b",
+          null
+        ]
+      ],
+      "onehot_columns": [
+        "machine_grade"
+      ]
+    }
+  },
+  "custom_formulas": null,
+  "smote_applied": false,
+  "applied_pipeline_steps": [
+    {
+      "step": "FeatureExpansion",
+      "params": {
+        "derived_columns": [
+          "vibration_freq__prod__pressure_psi",
+          "vibration_freq__ratio__pressure_psi",
+          "pressure_psi__ratio__vibration_freq",
+          "vibration_freq__prod__sensor_beta_mega",
+          "vibration_freq__ratio__sensor_beta_mega",
+          "sensor_beta_mega__ratio__vibration_freq",
+          "vibration_freq__prod__correlated_dummy",
+          "vibration_freq__ratio__correlated_dummy",
+          "correlated_dummy__ratio__vibration_freq",
+          "vibration_freq__prod__thermal_flux",
+          "thermal_flux__ratio__vibration_freq",
+          "pressure_psi__prod__sensor_beta_mega",
+          "pressure_psi__ratio__sensor_beta_mega",
+          "pressure_psi__prod__correlated_dummy",
+          "pressure_psi__ratio__correlated_dummy",
+          "pressure_psi__prod__thermal_flux",
+          "pressure_psi__ratio__thermal_flux",
+          "thermal_flux__ratio__pressure_psi",
+          "sensor_beta_mega__prod__correlated_dummy",
+          "sensor_beta_mega__ratio__correlated_dummy",
+          "correlated_dummy__ratio__sensor_beta_mega",
+          "sensor_beta_mega__prod__thermal_flux",
+          "sensor_beta_mega__ratio__thermal_flux",
+          "thermal_flux__ratio__sensor_beta_mega",
+          "correlated_dummy__prod__thermal_flux",
+          "correlated_dummy__ratio__thermal_flux",
+          "thermal_flux__ratio__correlated_dummy",
+          "vibration_freq__grpdev__machine_grade",
+          "pressure_psi__grpdev__machine_grade",
+          "sensor_beta_mega__grpdev__machine_grade",
+          "correlated_dummy__grpdev__machine_grade",
+          "thermal_flux__grpdev__machine_grade",
+          "thermal_flux_is_missing",
+          "magnetic_field_is_missing",
+          "machine_grade_is_missing"
+        ],
+        "onehot_columns": [
+          "machine_grade"
+        ]
+      }
+    },
+    {
+      "step": "Imputation",
+      "params": {
+        "method": "median",
+        "columns": [
+          "sensor_alpha_micro",
+          "sensor_beta_mega",
+          "thermal_flux",
+          "magnetic_field",
+          "vibration_freq",
+          "pressure_psi",
+          "correlated_dummy",
+          "vibration_freq__prod__pressure_psi",
+          "vibration_freq__ratio__pressure_psi",
+          "pressure_psi__ratio__vibration_freq",
+          "vibration_freq__prod__sensor_beta_mega",
+          "vibration_freq__ratio__sensor_beta_mega",
+          "sensor_beta_mega__ratio__vibration_freq",
+          "vibration_freq__prod__correlated_dummy",
+          "vibration_freq__ratio__correlated_dummy",
+          "correlated_dummy__ratio__vibration_freq",
+          "vibration_freq__prod__thermal_flux",
+          "thermal_flux__ratio__vibration_freq",
+          "pressure_psi__prod__sensor_beta_mega",
+          "pressure_psi__ratio__sensor_beta_mega",
+          "pressure_psi__prod__correlated_dummy",
+          "pressure_psi__ratio__correlated_dummy",
+          "pressure_psi__prod__thermal_flux",
+          "pressure_psi__ratio__thermal_flux",
+          "thermal_flux__ratio__pressure_psi",
+          "sensor_beta_mega__prod__correlated_dummy",
+          "sensor_beta_mega__ratio__correlated_dummy",
+          "correlated_dummy__ratio__sensor_beta_mega",
+          "sensor_beta_mega__prod__thermal_flux",
+          "sensor_beta_mega__ratio__thermal_flux",
+          "thermal_flux__ratio__sensor_beta_mega",
+          "correlated_dummy__prod__thermal_flux",
+          "correlated_dummy__ratio__thermal_flux",
+          "thermal_flux__ratio__correlated_dummy",
+          "vibration_freq__grpdev__machine_grade",
+          "pressure_psi__grpdev__machine_grade",
+          "sensor_beta_mega__grpdev__machine_grade",
+          "correlated_dummy__grpdev__machine_grade",
+          "thermal_flux__grpdev__machine_grade",
+          "thermal_flux_is_missing",
+          "magnetic_field_is_missing",
+          "machine_grade_is_missing"
+        ],
+        "medians": [
+          5.741246695833979e-07,
+          2003.4503784179688,
+          272.68846130371094,
+          -0.00025218824157491326,
+          -13.886966705322266,
+          100.1092758178711,
+          2.1189307517488487e-06,
+          -1319.5164610882857,
+          -0.13855517022908148,
+          0.06644550052805728,
+          -372042.84103319235,
+          -4.99999999999995e-05,
+          1.3537591059693876,
+          0.00030680348026607476,
+          -28778.5873129431,
+          1.2397750755777366e-09,
+          -3747.5804968337616,
+          0.18122760623281736,
+          188977.99562801374,
+          0.0006649144738478052,
+          0.00020506906743037508,
+          208569.5800442556,
+          25513.03153924347,
+          0.3667596463588266,
+          2.726581016412368,
+          0.00108432013262489,
+          4221474.113014366,
+          2.1443291188915977e-13,
+          530726.9691498205,
+          7.754623923200878,
+          0.0018153290108783248,
+          0.0006292254104712843,
+          9.60911219398237e-09,
+          568824.0645714988,
+          233.40629087060182,
+          0.03365085367187248,
+          -4979456.308658177,
+          -2.489882839508349e-06,
+          -0.1592663208203362,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "step": "RowPreservingClip",
+      "params": {
+        "method": "percentile",
+        "lower_percentile": 0.5,
+        "upper_percentile": 99.5,
+        "applies_to": [
+          "elastic_net",
+          "knn",
+          "lasso",
+          "linear_regression",
+          "ridge",
+          "svm"
+        ],
+        "raw_for": [
+          "decision_tree",
+          "gradient_boosting",
+          "gradient_boosting_quantile",
+          "lightgbm",
+          "lightgbm_quantile",
+          "random_forest",
+          "xgboost"
+        ],
+        "columns_clipped": [
+          "sensor_alpha_micro",
+          "sensor_beta_mega",
+          "thermal_flux",
+          "magnetic_field",
+          "vibration_freq",
+          "pressure_psi",
+          "correlated_dummy",
+          "vibration_freq__prod__pressure_psi",
+          "vibration_freq__ratio__pressure_psi",
+          "pressure_psi__ratio__vibration_freq",
+          "vibration_freq__prod__sensor_beta_mega",
+          "vibration_freq__ratio__sensor_beta_mega",
+          "sensor_beta_mega__ratio__vibration_freq",
+          "vibration_freq__prod__correlated_dummy",
+          "vibration_freq__ratio__correlated_dummy",
+          "correlated_dummy__ratio__vibration_freq",
+          "vibration_freq__prod__thermal_flux",
+          "thermal_flux__ratio__vibration_freq",
+          "pressure_psi__prod__sensor_beta_mega",
+          "pressure_psi__ratio__sensor_beta_mega",
+          "pressure_psi__prod__correlated_dummy",
+          "pressure_psi__ratio__correlated_dummy",
+          "pressure_psi__prod__thermal_flux",
+          "pressure_psi__ratio__thermal_flux",
+          "thermal_flux__ratio__pressure_psi",
+          "sensor_beta_mega__prod__correlated_dummy",
+          "sensor_beta_mega__ratio__correlated_dummy",
+          "correlated_dummy__ratio__sensor_beta_mega",
+          "sensor_beta_mega__prod__thermal_flux",
+          "sensor_beta_mega__ratio__thermal_flux",
+          "thermal_flux__ratio__sensor_beta_mega",
+          "correlated_dummy__prod__thermal_flux",
+          "correlated_dummy__ratio__thermal_flux",
+          "thermal_flux__ratio__correlated_dummy",
+          "vibration_freq__grpdev__machine_grade",
+          "pressure_psi__grpdev__machine_grade",
+          "sensor_beta_mega__grpdev__machine_grade",
+          "correlated_dummy__grpdev__machine_grade",
+          "thermal_flux__grpdev__machine_grade"
+        ],
+        "bounds": [
+          {
+            "lower": -0.00029668738978216424,
+            "upper": 0.00029671201380551796
+          },
+          {
+            "lower": -296779.0253125,
+            "upper": 299772.2584375
+          },
+          {
+            "lower": 124.6859387588501,
+            "upper": 421.59463775634765
+          },
+          {
+            "lower": -0.14838641338050365,
+            "upper": 0.1484477797150612
+          },
+          {
+            "lower": -2999.8882189941405,
+            "upper": 2969.06255859375
+          },
+          {
+            "lower": 56.34336256027222,
+            "upper": 143.6550909423828
+          },
+          {
+            "lower": -0.000934036003309302,
+            "upper": 0.0009335016141994858
+          },
+          {
+            "lower": -430696.6554967914,
+            "upper": 385057.2622145558
+          },
+          {
+            "lower": -53.41029617365721,
+            "upper": 45.04825675215752
+          },
+          {
+            "lower": 0.018722978391481473,
+            "upper": 6.604756970352785
+          },
+          {
+            "lower": -865431516.4900156,
+            "upper": 773458464.6423063
+          },
+          {
+            "lower": -0.4726316669893694,
+            "upper": 0.4844136742586491
+          },
+          {
+            "lower": -4659.487113831443,
+            "upper": 19999.999996
+          },
+          {
+            "lower": -2.5347116649761845,
+            "upper": 2.5445948092860036
+          },
+          {
+            "lower": -111000113.8473075,
+            "upper": 83131393.37406507
+          },
+          {
+            "lower": -1.523330020626498e-05,
+            "upper": 1.5644473585029246e-05
+          },
+          {
+            "lower": -1228382.4236003251,
+            "upper": 1114633.4981822849
+          },
+          {
+            "lower": 0.04279818913753004,
+            "upper": 16.85104169364996
+          },
+          {
+            "lower": -38429175.81811531,
+            "upper": 42015479.286246546
+          },
+          {
+            "lower": 0.00019281187552001077,
+            "upper": 0.06401333170323616
+          },
+          {
+            "lower": -0.12108737304524705,
+            "upper": 0.12127639553855833
+          },
+          {
+            "lower": 66427.74756723661,
+            "upper": 6853490.95146391
+          },
+          {
+            "lower": 8316.298009329359,
+            "upper": 56773.979433556204
+          },
+          {
+            "lower": 0.14713487711111678,
+            "upper": 1.034889666829792
+          },
+          {
+            "lower": 0.9662864413293072,
+            "upper": 6.796483804537554
+          },
+          {
+            "lower": -253.17751012621773,
+            "upper": 252.6206816031257
+          },
+          {
+            "lower": -7992932963.676765,
+            "upper": 20711425438.35259
+          },
+          {
+            "lower": -1.5158683797714415e-07,
+            "upper": 1.532918833544712e-07
+          },
+          {
+            "lower": -110882342.91604848,
+            "upper": 121195174.59086558
+          },
+          {
+            "lower": -1919.7306646441787,
+            "upper": 2259.072078352061
+          },
+          {
+            "lower": 0.00043368954907130656,
+            "upper": 0.16363300726157254
+          },
+          {
+            "lower": -0.3496984418693172,
+            "upper": 0.34999268087193797
+          },
+          {
+            "lower": -6.109789210751558e-06,
+            "upper": 6.0765787021469725e-06
+          },
+          {
+            "lower": 151697.7225336322,
+            "upper": 18752324.86139815
+          },
+          {
+            "lower": -2757.409398441719,
+            "upper": 3216.6459873004687
+          },
+          {
+            "lower": -43.71575954827759,
+            "upper": 43.58623313284238
+          },
+          {
+            "lower": -5373202.886735139,
+            "upper": -4631004.5908337
+          },
+          {
+            "lower": -0.001065146100780312,
+            "upper": 0.0010898454956082256
+          },
+          {
+            "lower": -148.17620973883663,
+            "upper": 148.7252362433203
+          },
+          {
+            "lower": -1e+300,
+            "upper": 1e+300
+          },
+          {
+            "lower": -1e+300,
+            "upper": 1e+300
+          },
+          {
+            "lower": -1e+300,
+            "upper": 1e+300
+          }
+        ],
+        "fit_rows": 318500,
+        "fit_split": "train",
+        "rows_dropped": 0
+      }
+    },
+    {
+      "step": "Scaling",
+      "params": {
+        "method": "standard",
+        "reason": "configured",
+        "trigger": null,
+        "fit_rows": 318500,
+        "fit_split": "train"
+      }
+    },
+    {
+      "step": "OneHotCategorical",
+      "params": {
+        "columns": [
+          "machine_grade"
+        ]
+      }
+    }
+  ],
+  "derived_features": [
+    {
+      "type": "product",
+      "a": "vibration_freq",
+      "b": "pressure_psi",
+      "out": "vibration_freq__prod__pressure_psi"
+    },
+    {
+      "type": "ratio_safe",
+      "a": "vibration_freq",
+      "b": "pressure_psi",
+      "out": "vibration_freq__ratio__pressure_psi"
+    },
+    {
+      "type": "ratio_safe",
+      "a": "pressure_psi",
+      "b": "vibration_freq",
+      "out": "pressure_psi__ratio__vibration_freq"
+    },
+    {
+      "type": "product",
+      "a": "vibration_freq",
+      "b": "sensor_beta_mega",
+      "out": "vibration_freq__prod__sensor_beta_mega"
+    },
+    {
+      "type": "ratio_safe",
+      "a": "vibration_freq",
+      "b": "sensor_beta_mega",
+      "out": "vibration_freq__ratio__sensor_beta_mega"
+    },
+    {
+      "type": "ratio_safe",
+      "a": "sensor_beta_mega",
+      "b": "vibration_freq",
+      "out": "sensor_beta_mega__ratio__vibration_freq"
+    },
+    {
+      "type": "product",
+      "a": "vibration_freq",
+      "b": "correlated_dummy",
+      "out": "vibration_freq__prod__correlated_dummy"
+    },
+    {
+      "type": "ratio_safe",
+      "a": "vibration_freq",
+      "b": "correlated_dummy",
+      "out": "vibration_freq__ratio__correlated_dummy"
+    },
+    {
+      "type": "ratio_safe",
+      "a": "correlated_dummy",
+      "b": "vibration_freq",
+      "out": "correlated_dummy__ratio__vibration_freq"
+    },
+    {
+      "type": "product",
+      "a": "vibration_freq",
+      "b": "thermal_flux",
+      "out": "vibration_freq__prod__thermal_flux"
+    },
+    {
+      "type": "ratio_safe",
+      "a": "thermal_flux",
+      "b": "vibration_freq",
+      "out": "thermal_flux__ratio__vibration_freq"
+    },
+    {
+      "type": "product",
+      "a": "pressure_psi",
+      "b": "sensor_beta_mega",
+      "out": "pressure_psi__prod__sensor_beta_mega"
+    },
+    {
+      "type": "ratio_safe",
+      "a": "pressure_psi",
+      "b": "sensor_beta_mega",
+      "out": "pressure_psi__ratio__sensor_beta_mega"
+    },
+    {
+      "type": "product",
+      "a": "pressure_psi",
+      "b": "correlated_dummy",
+      "out": "pressure_psi__prod__correlated_dummy"
+    },
+    {
+      "type": "ratio_safe",
+      "a": "pressure_psi",
+      "b": "correlated_dummy",
+      "out": "pressure_psi__ratio__correlated_dummy"
+    },
+    {
+      "type": "product",
+      "a": "pressure_psi",
+      "b": "thermal_flux",
+      "out": "pressure_psi__prod__thermal_flux"
+    },
+    {
+      "type": "ratio_safe",
+      "a": "pressure_psi",
+      "b": "thermal_flux",
+      "out": "pressure_psi__ratio__thermal_flux"
+    },
+    {
+      "type": "ratio_safe",
+      "a": "thermal_flux",
+      "b": "pressure_psi",
+      "out": "thermal_flux__ratio__pressure_psi"
+    },
+    {
+      "type": "product",
+      "a": "sensor_beta_mega",
+      "b": "correlated_dummy",
+      "out": "sensor_beta_mega__prod__correlated_dummy"
+    },
+    {
+      "type": "ratio_safe",
+      "a": "sensor_beta_mega",
+      "b": "correlated_dummy",
+      "out": "sensor_beta_mega__ratio__correlated_dummy"
+    },
+    {
+      "type": "ratio_safe",
+      "a": "correlated_dummy",
+      "b": "sensor_beta_mega",
+      "out": "correlated_dummy__ratio__sensor_beta_mega"
+    },
+    {
+      "type": "product",
+      "a": "sensor_beta_mega",
+      "b": "thermal_flux",
+      "out": "sensor_beta_mega__prod__thermal_flux"
+    },
+    {
+      "type": "ratio_safe",
+      "a": "sensor_beta_mega",
+      "b": "thermal_flux",
+      "out": "sensor_beta_mega__ratio__thermal_flux"
+    },
+    {
+      "type": "ratio_safe",
+      "a": "thermal_flux",
+      "b": "sensor_beta_mega",
+      "out": "thermal_flux__ratio__sensor_beta_mega"
+    },
+    {
+      "type": "product",
+      "a": "correlated_dummy",
+      "b": "thermal_flux",
+      "out": "correlated_dummy__prod__thermal_flux"
+    },
+    {
+      "type": "ratio_safe",
+      "a": "correlated_dummy",
+      "b": "thermal_flux",
+      "out": "correlated_dummy__ratio__thermal_flux"
+    },
+    {
+      "type": "ratio_safe",
+      "a": "thermal_flux",
+      "b": "correlated_dummy",
+      "out": "thermal_flux__ratio__correlated_dummy"
+    },
+    {
+      "type": "group_dev",
+      "source": "vibration_freq",
+      "group": "machine_grade",
+      "out": "vibration_freq__grpdev__machine_grade",
+      "map": {
+        "__missing__": -248.43070272,
+        "grade-a": -242.44010107,
+        "grade-b": -254.64065675
+      },
+      "unseen": -247.5508102
+    },
+    {
+      "type": "group_dev",
+      "source": "pressure_psi",
+      "group": "machine_grade",
+      "out": "pressure_psi__grpdev__machine_grade",
+      "map": {
+        "__missing__": 100.23155272,
+        "grade-a": 100.01021185,
+        "grade-b": 100.04058947
+      },
+      "unseen": 100.06764127
+    },
+    {
+      "type": "group_dev",
+      "source": "sensor_beta_mega",
+      "group": "machine_grade",
+      "out": "sensor_beta_mega__grpdev__machine_grade",
+      "map": {
+        "__missing__": 4967341.77987809,
+        "grade-a": 4930768.2208337,
+        "grade-b": 5078411.97611014
+      },
+      "unseen": 4984868.71021824
+    },
+    {
+      "type": "group_dev",
+      "source": "correlated_dummy",
+      "group": "machine_grade",
+      "out": "correlated_dummy__grpdev__machine_grade",
+      "map": {
+        "__missing__": -0.00022669,
+        "grade-a": 0.00031366,
+        "grade-b": -0.00031288
+      },
+      "unseen": 8.1e-07
+    },
+    {
+      "type": "group_dev",
+      "source": "thermal_flux",
+      "group": "machine_grade",
+      "out": "thermal_flux__grpdev__machine_grade",
+      "map": {
+        "__missing__": 272.62525448,
+        "grade-a": 272.92631466,
+        "grade-b": 272.92002797
+      },
+      "unseen": 272.85913428
+    },
+    {
+      "type": "missing_flag",
+      "source": "thermal_flux",
+      "out": "thermal_flux_is_missing",
+      "kind": "numeric"
+    },
+    {
+      "type": "missing_flag",
+      "source": "magnetic_field",
+      "out": "magnetic_field_is_missing",
+      "kind": "numeric"
+    },
+    {
+      "type": "missing_flag",
+      "source": "machine_grade",
+      "out": "machine_grade_is_missing",
+      "kind": "categorical"
+    }
+  ],
+  "input_repair": {
+    "normalize": {
+      "record_uuid": "casefold",
+      "system_status": "casefold",
+      "machine_grade": "casefold"
+    }
+  },
+  "feature_expansion_report": {
+    "numeric": [
+      {
+        "col": "sensor_alpha_micro",
+        "variance": 0.0,
+        "skew": -0.003704,
+        "min": -0.0003,
+        "n_unique": 298330,
+        "abs_corr": 0.043995,
+        "log1p_candidate": false,
+        "high_impact": false
+      },
+      {
+        "col": "sensor_beta_mega",
+        "variance": 4959523430762701.0,
+        "skew": 14.058082,
+        "min": -299999.6875,
+        "n_unique": 297065,
+        "abs_corr": 0.047625,
+        "log1p_candidate": false,
+        "high_impact": true
+      },
+      {
+        "col": "thermal_flux",
+        "variance": 7491.446599,
+        "skew": 0.003931,
+        "min": 123.150154,
+        "n_unique": 295815,
+        "abs_corr": 0.086925,
+        "log1p_candidate": false,
+        "high_impact": false
+      },
+      {
+        "col": "magnetic_field",
+        "variance": 0.007506,
+        "skew": 0.001465,
+        "min": -0.15,
+        "n_unique": 298294,
+        "abs_corr": 0.003446,
+        "log1p_candidate": false,
+        "high_impact": false
+      },
+      {
+        "col": "vibration_freq",
+        "variance": 15404354.764567,
+        "skew": -10.13165,
+        "min": -50000.0,
+        "n_unique": 315800,
+        "abs_corr": 0.002904,
+        "log1p_candidate": false,
+        "high_impact": false
+      },
+      {
+        "col": "pressure_psi",
+        "variance": 647.58859,
+        "skew": -0.003155,
+        "min": 55.900444,
+        "n_unique": 313451,
+        "abs_corr": 0.002502,
+        "log1p_candidate": false,
+        "high_impact": false
+      },
+      {
+        "col": "correlated_dummy",
+        "variance": 0.0,
+        "skew": -0.003742,
+        "min": -0.000972,
+        "n_unique": 317479,
+        "abs_corr": 0.043885,
+        "log1p_candidate": false,
+        "high_impact": false
+      }
+    ],
+    "log1p_columns": [],
+    "high_impact_numeric": [
+      "sensor_beta_mega"
+    ],
+    "ordinal_columns": [],
+    "target_encoded_columns": [],
+    "frequency_encoded_columns": [],
+    "onehot_columns": [
+      "machine_grade"
+    ],
+    "skipped_columns": [],
+    "signal_gated": {
+      "enabled": true,
+      "probe_engine": "lightgbm",
+      "probe_rows": 25000,
+      "top_signal_features": [
+        {
+          "col": "vibration_freq",
+          "gain_share": 0.204
+        },
+        {
+          "col": "pressure_psi",
+          "gain_share": 0.2005
+        },
+        {
+          "col": "sensor_beta_mega",
+          "gain_share": 0.1755
+        },
+        {
+          "col": "correlated_dummy",
+          "gain_share": 0.1534
+        },
+        {
+          "col": "thermal_flux",
+          "gain_share": 0.1336
+        }
+      ],
+      "excluded_suspected_noise": {},
+      "junk_columns": {},
+      "shadow_gain_share": 0.006001,
+      "top_categorical": "machine_grade",
+      "n_products": 10,
+      "n_ratios": 20,
+      "n_group_deviations": 5
+    },
+    "missing_flags": {
+      "min_missing_rate": 0.02,
+      "evaluated_columns": [
+        "sensor_alpha_micro",
+        "sensor_beta_mega",
+        "thermal_flux",
+        "magnetic_field",
+        "machine_grade"
+      ],
+      "flagged_columns": [
+        "sensor_alpha_micro",
+        "sensor_beta_mega",
+        "thermal_flux",
+        "magnetic_field",
+        "machine_grade"
+      ],
+      "duplicate_pattern": {}
+    },
+    "pruned_noise": {
+      "enabled": true,
+      "rule": "drop when gain == 0, or when BOTH the held-out permutation importance (<= max(0.0e+00, best random shadow column)) and the gain (<= best random shadow column) are within the noise range",
+      "probe_engine": "lightgbm",
+      "probe_rows": 25000,
+      "shadow_gain_share": 0.002078,
+      "shadow_permutation_ceiling": 0.17397833,
+      "evaluated": 40,
+      "n_dropped": 5,
+      "dropped": [
+        {
+          "col": "vibration_freq__ratio__thermal_flux",
+          "gain_share": 0.000903,
+          "permutation_importance": 0.05643511,
+          "reason": "held-out permutation importance and gain both within the random-noise range"
+        },
+        {
+          "col": "sensor_beta_mega__ratio__pressure_psi",
+          "gain_share": 0.000294,
+          "permutation_importance": 0.00762054,
+          "reason": "held-out permutation importance and gain both within the random-noise range"
+        },
+        {
+          "col": "correlated_dummy__ratio__pressure_psi",
+          "gain_share": 0.001304,
+          "permutation_importance": -0.0780762,
+          "reason": "held-out permutation importance and gain both within the random-noise range"
+        },
+        {
+          "col": "sensor_alpha_micro_is_missing",
+          "gain_share": 0.0,
+          "permutation_importance": 0.0,
+          "reason": "gain == 0"
+        },
+        {
+          "col": "sensor_beta_mega_is_missing",
+          "gain_share": 0.000385,
+          "permutation_importance": -0.02347806,
+          "reason": "held-out permutation importance and gain both within the random-noise range"
+        }
+      ],
+      "kept": [
+        {
+          "col": "vibration_freq__prod__pressure_psi",
+          "gain_share": 0.015983,
+          "permutation_importance": 14.88323156
+        },
+        {
+          "col": "vibration_freq__ratio__pressure_psi",
+          "gain_share": 0.006315,
+          "permutation_importance": 9.58818237
+        },
+        {
+          "col": "pressure_psi__ratio__vibration_freq",
+          "gain_share": 0.116759,
+          "permutation_importance": 149.18804314
+        },
+        {
+          "col": "vibration_freq__prod__sensor_beta_mega",
+          "gain_share": 0.005079,
+          "permutation_importance": 2.3693354
+        },
+        {
+          "col": "vibration_freq__ratio__sensor_beta_mega",
+          "gain_share": 0.001805,
+          "permutation_importance": 1.78913704
+        },
+        {
+          "col": "sensor_beta_mega__ratio__vibration_freq",
+          "gain_share": 0.002336,
+          "permutation_importance": 0.63379035
+        },
+        {
+          "col": "vibration_freq__prod__correlated_dummy",
+          "gain_share": 0.010196,
+          "permutation_importance": 1.44358403
+        },
+        {
+          "col": "vibration_freq__ratio__correlated_dummy",
+          "gain_share": 0.003634,
+          "permutation_importance": 2.17388894
+        },
+        {
+          "col": "correlated_dummy__ratio__vibration_freq",
+          "gain_share": 0.001225,
+          "permutation_importance": 0.40086168
+        },
+        {
+          "col": "vibration_freq__prod__thermal_flux",
+          "gain_share": 0.002152,
+          "permutation_importance": 2.74970571
+        },
+        {
+          "col": "thermal_flux__ratio__vibration_freq",
+          "gain_share": 0.016407,
+          "permutation_importance": 6.25680778
+        },
+        {
+          "col": "pressure_psi__prod__sensor_beta_mega",
+          "gain_share": 0.001897,
+          "permutation_importance": 0.43283104
+        },
+        {
+          "col": "pressure_psi__ratio__sensor_beta_mega",
+          "gain_share": 0.026167,
+          "permutation_importance": 13.46276905
+        },
+        {
+          "col": "pressure_psi__prod__correlated_dummy",
+          "gain_share": 0.001142,
+          "permutation_importance": 0.25026988
+        },
+        {
+          "col": "pressure_psi__ratio__correlated_dummy",
+          "gain_share": 0.029163,
+          "permutation_importance": 15.6537456
+        },
+        {
+          "col": "pressure_psi__prod__thermal_flux",
+          "gain_share": 0.01278,
+          "permutation_importance": 7.11270531
+        },
+        {
+          "col": "pressure_psi__ratio__thermal_flux",
+          "gain_share": 0.005087,
+          "permutation_importance": 1.45230483
+        },
+        {
+          "col": "thermal_flux__ratio__pressure_psi",
+          "gain_share": 0.005628,
+          "permutation_importance": 1.0598952
+        },
+        {
+          "col": "sensor_beta_mega__prod__correlated_dummy",
+          "gain_share": 0.15089,
+          "permutation_importance": 180.42529522
+        },
+        {
+          "col": "sensor_beta_mega__ratio__correlated_dummy",
+          "gain_share": 0.001989,
+          "permutation_importance": 3.60814895
+        },
+        {
+          "col": "correlated_dummy__ratio__sensor_beta_mega",
+          "gain_share": 0.003805,
+          "permutation_importance": 4.49138139
+        },
+        {
+          "col": "sensor_beta_mega__prod__thermal_flux",
+          "gain_share": 0.009222,
+          "permutation_importance": 7.04801027
+        },
+        {
+          "col": "sensor_beta_mega__ratio__thermal_flux",
+          "gain_share": 0.003833,
+          "permutation_importance": 1.78650645
+        },
+        {
+          "col": "thermal_flux__ratio__sensor_beta_mega",
+          "gain_share": 0.076052,
+          "permutation_importance": 75.39035968
+        },
+        {
+          "col": "correlated_dummy__prod__thermal_flux",
+          "gain_share": 0.013195,
+          "permutation_importance": 10.48864913
+        },
+        {
+          "col": "correlated_dummy__ratio__thermal_flux",
+          "gain_share": 0.006078,
+          "permutation_importance": 3.42825038
+        },
+        {
+          "col": "thermal_flux__ratio__correlated_dummy",
+          "gain_share": 0.06013,
+          "permutation_importance": 76.35282186
+        },
+        {
+          "col": "vibration_freq__grpdev__machine_grade",
+          "gain_share": 0.004258,
+          "permutation_importance": 2.58224311
+        },
+        {
+          "col": "pressure_psi__grpdev__machine_grade",
+          "gain_share": 0.124248,
+          "permutation_importance": 144.26376559
+        },
+        {
+          "col": "sensor_beta_mega__grpdev__machine_grade",
+          "gain_share": 0.003999,
+          "permutation_importance": 2.44745203
+        },
+        {
+          "col": "correlated_dummy__grpdev__machine_grade",
+          "gain_share": 0.003069,
+          "permutation_importance": 2.58786725
+        },
+        {
+          "col": "thermal_flux__grpdev__machine_grade",
+          "gain_share": 0.056387,
+          "permutation_importance": 78.1420476
+        },
+        {
+          "col": "thermal_flux_is_missing",
+          "gain_share": 0.000891,
+          "permutation_importance": 0.1864389
+        },
+        {
+          "col": "magnetic_field_is_missing",
+          "gain_share": 0.001813,
+          "permutation_importance": 1.77218414
+        },
+        {
+          "col": "machine_grade_is_missing",
+          "gain_share": 0.028314,
+          "permutation_importance": 35.43061625
+        }
+      ]
+    }
+  },
+  "row_preserving_clip": {
+    "enabled": true,
+    "lower_percentile": 0.5,
+    "upper_percentile": 99.5,
+    "fit_split": "train",
+    "fit_rows": 318500,
+    "rows_dropped": 0,
+    "columns_clipped": [
+      "sensor_alpha_micro",
+      "sensor_beta_mega",
+      "thermal_flux",
+      "magnetic_field",
+      "vibration_freq",
+      "pressure_psi",
+      "correlated_dummy",
+      "vibration_freq__prod__pressure_psi",
+      "vibration_freq__ratio__pressure_psi",
+      "pressure_psi__ratio__vibration_freq",
+      "vibration_freq__prod__sensor_beta_mega",
+      "vibration_freq__ratio__sensor_beta_mega",
+      "sensor_beta_mega__ratio__vibration_freq",
+      "vibration_freq__prod__correlated_dummy",
+      "vibration_freq__ratio__correlated_dummy",
+      "correlated_dummy__ratio__vibration_freq",
+      "vibration_freq__prod__thermal_flux",
+      "thermal_flux__ratio__vibration_freq",
+      "pressure_psi__prod__sensor_beta_mega",
+      "pressure_psi__ratio__sensor_beta_mega",
+      "pressure_psi__prod__correlated_dummy",
+      "pressure_psi__ratio__correlated_dummy",
+      "pressure_psi__prod__thermal_flux",
+      "pressure_psi__ratio__thermal_flux",
+      "thermal_flux__ratio__pressure_psi",
+      "sensor_beta_mega__prod__correlated_dummy",
+      "sensor_beta_mega__ratio__correlated_dummy",
+      "correlated_dummy__ratio__sensor_beta_mega",
+      "sensor_beta_mega__prod__thermal_flux",
+      "sensor_beta_mega__ratio__thermal_flux",
+      "thermal_flux__ratio__sensor_beta_mega",
+      "correlated_dummy__prod__thermal_flux",
+      "correlated_dummy__ratio__thermal_flux",
+      "thermal_flux__ratio__correlated_dummy",
+      "vibration_freq__grpdev__machine_grade",
+      "pressure_psi__grpdev__machine_grade",
+      "sensor_beta_mega__grpdev__machine_grade",
+      "correlated_dummy__grpdev__machine_grade",
+      "thermal_flux__grpdev__machine_grade"
+    ],
+    "columns_skipped_discrete": [
+      "thermal_flux_is_missing",
+      "magnetic_field_is_missing",
+      "machine_grade_is_missing"
+    ],
+    "models_clipped": [
+      "elastic_net",
+      "knn",
+      "lasso",
+      "linear_regression",
+      "ridge",
+      "svm"
+    ],
+    "models_raw": [
+      "decision_tree",
+      "gradient_boosting",
+      "gradient_boosting_quantile",
+      "lightgbm",
+      "lightgbm_quantile",
+      "random_forest",
+      "xgboost"
+    ],
+    "active_for": "lightgbm_quantile",
+    "applied": false
+  },
+  "robust_objective": {
+    "enabled": true,
+    "task": "regression",
+    "objective": "huber",
+    "huber_delta": 42.57419802,
+    "robust_sigma_mad": 31.65367882
+  },
+  "ingestion_mode_context": "json_array",
+  "log_transform_target": false,
+  "log_target_pad_frac": 0.0,
+  "target_bounds": {
+    "min": -64.34568786621094,
+    "max": 171.96832275390625,
+    "floor": null,
+    "ceiling": null,
+    "source": "detected"
+  },
+  "weighted_least_squares": {
+    "applied": false,
+    "reason": "not a regression task or weighted_least_squares=False"
+  }
+}

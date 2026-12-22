@@ -1,0 +1,31 @@
+{
+  "metric": "test rmse",
+  "better": "lower",
+  "ann": {
+    "rmse": 14.207086842580274,
+    "mae": 11.220880344628602,
+    "r2": 0.786443392541831,
+    "n_test_rows": 98001
+  },
+  "tabular_ml": {
+    "rmse": 13.390181757066292,
+    "mae": 10.57081537206265,
+    "r2": 0.8102962625305639,
+    "n_test_rows": 98001
+  },
+  "tabular_model": "lightgbm_quantile",
+  "winner": "TABULAR_ML",
+  "status": "compared",
+  "trigger": "ANN switch = yes (build both, deploy the best)",
+  "tabular_candidate_dir": "/content/output_tabular_candidate",
+  "switch_choice": "best",
+  "best_model": "TABULAR_ML",
+  "deployed_model": "TABULAR_ML",
+  "switch_to_tabular_ml": true,
+  "decision_source": "answer: yes -> the BEST of ANN and TABULAR_ML is deployed (AUTOML_ANN_SWITCH / dl_sanity.ann_switch)",
+  "summary": [
+    "held-out TEST rmse (lower is better): ANN 14.2071 | TABULAR_ML (lightgbm_quantile) 13.3902",
+    "held-out TEST r2: ANN 0.7864 | TABULAR_ML 0.8103; mae: ANN 11.2209 | TABULAR_ML 10.5708",
+    "same-split VALIDATION rmse (fallback check): ANN 14.2041 | best classical 'lightgbm' 14.929938688653952"
+  ]
+}

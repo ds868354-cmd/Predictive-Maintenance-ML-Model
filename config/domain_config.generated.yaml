@@ -1,0 +1,58 @@
+description: 'Generated for THIS dataset by Enterprise AI AutoML Pipeline 1.0.0 (column
+  names only, no values). Not read automatically: rename it to domain_config.yaml
+  to reuse it; the `dataset:` block makes a run on a different dataset ignore it.
+  Findings: domain_config_report.json.'
+dataset:
+  n_columns: 45
+  columns_sha256: 656b9f15da4145574544ad95c4f0d8c739d38c27fb527ba6527900c77a0ebf34
+  columns:
+  - correlated_dummy
+  - correlated_dummy__grpdev__machine_grade
+  - correlated_dummy__prod__thermal_flux
+  - correlated_dummy__ratio__sensor_beta_mega
+  - correlated_dummy__ratio__thermal_flux
+  - correlated_dummy__ratio__vibration_freq
+  - machine_grade
+  - machine_grade_is_missing
+  - magnetic_field
+  - magnetic_field_is_missing
+  - pressure_psi
+  - pressure_psi__grpdev__machine_grade
+  - pressure_psi__prod__correlated_dummy
+  - pressure_psi__prod__sensor_beta_mega
+  - pressure_psi__prod__thermal_flux
+  - pressure_psi__ratio__correlated_dummy
+  - pressure_psi__ratio__sensor_beta_mega
+  - pressure_psi__ratio__thermal_flux
+  - pressure_psi__ratio__vibration_freq
+  - sensor_alpha_micro
+  - sensor_beta_mega
+  - sensor_beta_mega__grpdev__machine_grade
+  - sensor_beta_mega__prod__correlated_dummy
+  - sensor_beta_mega__prod__thermal_flux
+  - sensor_beta_mega__ratio__correlated_dummy
+  - sensor_beta_mega__ratio__thermal_flux
+  - sensor_beta_mega__ratio__vibration_freq
+  - system_status
+  - target_efficiency_score
+  - thermal_flux
+  - thermal_flux__grpdev__machine_grade
+  - thermal_flux__ratio__correlated_dummy
+  - thermal_flux__ratio__pressure_psi
+  - thermal_flux__ratio__sensor_beta_mega
+  - thermal_flux__ratio__vibration_freq
+  - thermal_flux_is_missing
+  - vibration_freq
+  - vibration_freq__grpdev__machine_grade
+  - vibration_freq__prod__correlated_dummy
+  - vibration_freq__prod__pressure_psi
+  - vibration_freq__prod__sensor_beta_mega
+  - vibration_freq__prod__thermal_flux
+  - vibration_freq__ratio__correlated_dummy
+  - vibration_freq__ratio__pressure_psi
+  - vibration_freq__ratio__sensor_beta_mega
+domain:
+  industry: manufacturing_iiot
+  auto_drop_sensitive: true
+  keep_sensitive_columns: []
+  extra_sensitive_columns: []

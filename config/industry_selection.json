@@ -1,0 +1,41 @@
+{
+  "model_type": "ANN",
+  "industry": "manufacturing_iiot",
+  "label": "Manufacturing Iiot",
+  "source": "explicit (--industry / config)",
+  "mode": "auto",
+  "columns_hash": "6587e745c6a474f9",
+  "suggestions": [
+    {
+      "industry": "manufacturing_iiot",
+      "label": "Manufacturing Iiot",
+      "score": 2.8,
+      "confidence_pct": 59.0
+    },
+    {
+      "industry": "hospitals_clinical",
+      "label": "Hospitals Clinical",
+      "score": 0.7,
+      "confidence_pct": 15.0
+    },
+    {
+      "industry": "k12_schools",
+      "label": "K12 Schools",
+      "score": 0.7,
+      "confidence_pct": 15.0
+    },
+    {
+      "industry": "meteorology_climate",
+      "label": "Meteorology Climate",
+      "score": 0.6,
+      "confidence_pct": 13.0
+    },
+    {
+      "industry": "libraries_archives",
+      "label": "Libraries Archives",
+      "score": 0.3,
+      "confidence_pct": 6.0
+    }
+  ],
+  "governance_applied": true
+}

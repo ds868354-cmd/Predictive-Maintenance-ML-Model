@@ -1,0 +1,228 @@
+{
+  "rerouted_from": "ANN",
+  "rerouted_to": "TABULAR_ML",
+  "mode": "manual",
+  "comparison": {
+    "metric": "test rmse",
+    "better": "lower",
+    "ann": {
+      "rmse": 14.207086842580274,
+      "mae": 11.220880344628602,
+      "r2": 0.786443392541831,
+      "n_test_rows": 98001
+    },
+    "tabular_ml": {
+      "rmse": 13.390181757066292,
+      "mae": 10.57081537206265,
+      "r2": 0.8102962625305639,
+      "n_test_rows": 98001
+    },
+    "tabular_model": "lightgbm_quantile",
+    "winner": "TABULAR_ML",
+    "status": "compared",
+    "trigger": "ANN switch = yes (build both, deploy the best)",
+    "tabular_candidate_dir": "/content/output_tabular_candidate",
+    "switch_choice": "best",
+    "best_model": "TABULAR_ML",
+    "deployed_model": "TABULAR_ML",
+    "switch_to_tabular_ml": true,
+    "decision_source": "answer: yes -> the BEST of ANN and TABULAR_ML is deployed (AUTOML_ANN_SWITCH / dl_sanity.ann_switch)"
+  },
+  "dl_sanity": {
+    "enabled": true,
+    "kind": "tabular",
+    "warnings": [
+      {
+        "code": "lr_floor_early",
+        "message": "the learning rate decayed to its minimum (1e-06) at epoch 10 of 30 -- the remaining epochs trained with a frozen step size; the schedule decayed too fast for this problem."
+      }
+    ],
+    "tuning": {
+      "attempted": true,
+      "attempts": [
+        {
+          "tag": "lr_x3+patience",
+          "overrides": {
+            "learning_rate": 0.009000000000000001,
+            "lr_reduce_patience": 10,
+            "early_stopping_patience": 6
+          },
+          "epochs": 30,
+          "val_loss": 0.22808041954726924,
+          "seconds": 252.28,
+          "accepted": false,
+          "min_lr": 3.0024364014968013e-08
+        },
+        {
+          "tag": "batch_size_/2",
+          "overrides": {
+            "batch_size": 128,
+            "lr_reduce_patience": 10
+          },
+          "epochs": 30,
+          "val_loss": 0.23798300612929577,
+          "seconds": 373.82,
+          "accepted": false,
+          "min_lr": 6.001219179823943e-08
+        },
+        {
+          "tag": "lr_/3+patience",
+          "overrides": {
+            "learning_rate": 0.001,
+            "lr_reduce_patience": 10,
+            "early_stopping_patience": 6
+          },
+          "epochs": 30,
+          "val_loss": 0.21415841057261026,
+          "seconds": 252.2,
+          "accepted": true,
+          "min_lr": 3.0024364014968013e-08
+        },
+        {
+          "tag": "weight_decay_x10",
+          "overrides": {
+            "weight_decay": 0.1,
+            "learning_rate": 0.0015,
+            "lr_reduce_patience": 10
+          },
+          "epochs": 30,
+          "val_loss": 0.3584607825384466,
+          "seconds": 217.66,
+          "accepted": false,
+          "min_lr": 6.004872802993603e-08
+        }
+      ],
+      "chosen": "lr_/3+patience"
+    },
+    "status": "tuned_still_warn",
+    "history_analysis": {
+      "epochs_run": 30,
+      "lr_start": 0.0008403497700192851,
+      "lr_end": 3.0024364014968013e-08,
+      "lr_min": 3.0024364014968013e-08,
+      "lr_floor": 1e-06,
+      "lr_floor_epoch": 10,
+      "best_epoch": 29,
+      "best_val_loss": 0.22474710510638923
+    },
+    "benchmark": {
+      "kind": "tabular",
+      "task": "regression",
+      "baselines": {
+        "gradient_boosting": {
+          "rmse": 0.5339929898567796,
+          "r2": 0.7157733585934101
+        },
+        "linear": {
+          "rmse": 0.9866769004035453,
+          "r2": 0.029616117477416992
+        }
+      },
+      "deep": {
+        "rmse": 0.4742651424936493,
+        "r2": 0.7757997512817383
+      },
+      "best_baseline": "gradient_boosting",
+      "metric": "rmse",
+      "gap": -0.11185136977013432,
+      "gap_note": "relative RMSE excess of the deep model (>0 = deep worse)",
+      "deep_clearly_worse": false
+    },
+    "after_tuning": {
+      "history_analysis": {
+        "epochs_run": 30,
+        "lr_start": 0.0008403497700192851,
+        "lr_end": 3.0024364014968013e-08,
+        "lr_min": 3.0024364014968013e-08,
+        "lr_floor": 1e-06,
+        "lr_floor_epoch": 10,
+        "best_epoch": 28,
+        "best_val_loss": 0.21415841057261026
+      },
+      "benchmark": {
+        "kind": "tabular",
+        "task": "regression",
+        "baselines": {
+          "gradient_boosting": {
+            "rmse": 0.5339929898567796,
+            "r2": 0.7157733585934101
+          },
+          "linear": {
+            "rmse": 0.9866769004035453,
+            "r2": 0.029616117477416992
+          }
+        },
+        "deep": {
+          "rmse": 0.46287066581606817,
+          "r2": 0.7864434123039246
+        },
+        "best_baseline": "gradient_boosting",
+        "metric": "rmse",
+        "gap": -0.1331896211966881,
+        "gap_note": "relative RMSE excess of the deep model (>0 = deep worse)",
+        "deep_clearly_worse": false
+      }
+    },
+    "warnings_after_tuning": [
+      "lr_floor_early"
+    ],
+    "deep_clearly_worse_final": false,
+    "champion_challenger": {
+      "enabled": false,
+      "attempted": false,
+      "attempts": [],
+      "champion": "original",
+      "decision": "keep_ann",
+      "reason": "champion/challenger disabled (dl_sanity.champion_challenger: false)",
+      "deep_clearly_worse_before": false,
+      "deep_clearly_worse_final": null
+    },
+    "classical_fallback": {
+      "enabled": true,
+      "metric": "validation rmse",
+      "decision": "keep_ann",
+      "reason": "the ANN's validation rmse 14.2041 is not worse than the classical 'lightgbm' baseline 14.9299 -- keeping the ANN",
+      "deep_val_f1_macro": null,
+      "baselines_val_f1_macro": {},
+      "best_baseline": "lightgbm",
+      "gain": 0.04861807043277566,
+      "min_gain": 0.0,
+      "after_extra_tuning": true,
+      "deep_val_rmse": 14.204073877931952,
+      "baselines_val_rmse": {
+        "gradient_boosting": 16.405986981476016,
+        "linear": 30.211936738333094,
+        "lightgbm": 14.929938688653952,
+        "xgboost": 15.29766704301691
+      },
+      "rmse_margin": 0.0,
+      "n_val_rows": 73499
+    },
+    "reroute_mode": "ask",
+    "ann_switch": "yes",
+    "quality_evidence": {
+      "val_r2": 0.785106308771945,
+      "rmse_improvement_vs_median": 0.5364387727354424,
+      "train_val_gap": 0.0031805304750840424
+    },
+    "champion_gate": {
+      "enabled": true,
+      "decision": "export_ann",
+      "triggered_by": [],
+      "reason": "ANN validation R2 0.7851 vs classical winner 'lightgbm' 0.7626 (gap -0.0225, allowed 0.03) -> exporting the ANN",
+      "f1_margin": 0.03,
+      "ann_switch_overridden": null,
+      "n_val_rows": 73499,
+      "ann_val_f1_macro": null,
+      "ann_val_min_class_recall": null,
+      "classical_winner": "lightgbm",
+      "classical_val_f1_macro": null,
+      "classical_val_min_class_recall": null,
+      "f1_gap": null,
+      "classical_candidates": {},
+      "ann_val_r2": 0.7851,
+      "classical_val_r2": 0.7626,
+      "r2_gap": -0.0225
+    }
+  }
+}

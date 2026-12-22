@@ -1,0 +1,7 @@
+# domain_config.yaml -- every key is optional
+domain:
+  industry: "auto"            # null / "" / "auto" = detect from the dataset | "none" = no detection | "higher_education" or [k12_schools, ...] = that industry only
+  auto_drop_sensitive: true   # default true for this schema; false = scan + report + fairness review, nothing dropped
+  keep_sensitive_columns: []  # e.g. ["age", "gender"] -> never dropped (alias: whitelist_columns)
+  extra_sensitive_columns: [] # custom columns to drop (plain names of 4+ characters also match as a substring)
+  # min_confidence: 0.5       # auto-detection threshold; below it the global PII baseline is used
